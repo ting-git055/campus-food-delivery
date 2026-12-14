@@ -1,0 +1,872 @@
+{
+  "generated_at": "2026-12-14T13:58:00Z",
+  "python": "3.11.8",
+  "total": 123,
+  "passed": 123,
+  "failed": 0,
+  "skipped": 0,
+  "exitstatus": 0,
+  "tests": [
+    {
+      "nodeid": "tests/test_access.py::test_admin_can_view_any_order",
+      "case_id": "TC-SEC-004",
+      "title": "管理员可以查看任意订单详情",
+      "outcome": "passed",
+      "duration_seconds": 0.048
+    },
+    {
+      "nodeid": "tests/test_access.py::test_admin_order_list_contains_all_shops",
+      "case_id": "TC-SEC-012",
+      "title": "管理员订单列表包含所有店铺订单",
+      "outcome": "passed",
+      "duration_seconds": 0.096
+    },
+    {
+      "nodeid": "tests/test_access.py::test_assigned_dorm_can_view_order",
+      "case_id": "TC-SEC-003",
+      "title": "已接楼内任务的送餐员才能查看订单",
+      "outcome": "passed",
+      "duration_seconds": 0.382
+    },
+    {
+      "nodeid": "tests/test_access.py::test_assigned_runner_can_view_order",
+      "case_id": "TC-SEC-002",
+      "title": "已接取任务的配送员才能查看订单",
+      "outcome": "passed",
+      "duration_seconds": 0.321
+    },
+    {
+      "nodeid": "tests/test_access.py::test_other_merchant_cannot_arrive_gate",
+      "case_id": "TC-SEC-009",
+      "title": "其他商家不能操作本店订单到校门",
+      "outcome": "passed",
+      "duration_seconds": 0.17
+    },
+    {
+      "nodeid": "tests/test_access.py::test_pickup_code_hidden_from_non_student",
+      "case_id": "TC-SEC-006",
+      "title": "取餐码只对学生本人可见",
+      "outcome": "passed",
+      "duration_seconds": 0.506
+    },
+    {
+      "nodeid": "tests/test_access.py::test_runner_and_dorm_cannot_list_orders",
+      "case_id": "TC-SEC-005",
+      "title": "配送角色不能访问订单列表接口",
+      "outcome": "passed",
+      "duration_seconds": 0.091
+    },
+    {
+      "nodeid": "tests/test_access.py::test_shop_order_lists_are_scoped",
+      "case_id": "TC-SEC-011",
+      "title": "店铺员工订单列表只返回本店订单",
+      "outcome": "passed",
+      "duration_seconds": 0.092
+    },
+    {
+      "nodeid": "tests/test_access.py::test_shop_staff_can_view_own_shop_order",
+      "case_id": "TC-SEC-001",
+      "title": "店铺员工只能查看本店订单详情",
+      "outcome": "passed",
+      "duration_seconds": 0.115
+    },
+    {
+      "nodeid": "tests/test_access.py::test_student_cannot_call_staff_actions",
+      "case_id": "TC-SEC-010",
+      "title": "学生不能调用商家、配送与楼内操作接口",
+      "outcome": "passed",
+      "duration_seconds": 0.269
+    },
+    {
+      "nodeid": "tests/test_access.py::test_students_cannot_access_task_lists",
+      "case_id": "TC-SEC-007",
+      "title": "学生不能访问配送任务列表",
+      "outcome": "passed",
+      "duration_seconds": 0.033
+    },
+    {
+      "nodeid": "tests/test_access.py::test_task_and_order_endpoints_require_auth",
+      "case_id": "TC-SEC-008",
+      "title": "订单与任务接口未登录返回 401",
+      "outcome": "passed",
+      "duration_seconds": 0.031
+    },
+    {
+      "nodeid": "tests/test_admin.py::test_admin_open_task_counts",
+      "case_id": "TC-ADM-003",
+      "title": "统计中的待取餐与待楼内任务数量正确",
+      "outcome": "passed",
+      "duration_seconds": 0.716
+    },
+    {
+      "nodeid": "tests/test_admin.py::test_admin_stats_after_completed_order",
+      "case_id": "TC-ADM-002",
+      "title": "完成订单后营收、完成数与店铺统计更新",
+      "outcome": "passed",
+      "duration_seconds": 0.402
+    },
+    {
+      "nodeid": "tests/test_admin.py::test_admin_stats_forbidden_for_other_roles",
+      "case_id": "TC-ADM-005",
+      "title": "非管理员不能访问运营统计",
+      "outcome": "passed",
+      "duration_seconds": 0.107
+    },
+    {
+      "nodeid": "tests/test_admin.py::test_admin_stats_initial",
+      "case_id": "TC-ADM-001",
+      "title": "初始运营统计全部为零",
+      "outcome": "passed",
+      "duration_seconds": 0.038
+    },
+    {
+      "nodeid": "tests/test_admin.py::test_admin_status_filter_and_pagination",
+      "case_id": "TC-ADM-006",
+      "title": "管理员订单列表支持状态筛选与分页",
+      "outcome": "passed",
+      "duration_seconds": 0.241
+    },
+    {
+      "nodeid": "tests/test_admin.py::test_cancelled_order_not_counted_as_revenue",
+      "case_id": "TC-ADM-004",
+      "title": "已取消订单不计入完成数与营收",
+      "outcome": "passed",
+      "duration_seconds": 0.153
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_expired_session_rejected",
+      "case_id": "TC-AUTH-018",
+      "title": "过期会话 token 被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.079
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_health_no_auth",
+      "case_id": "TC-AUTH-001",
+      "title": "健康检查无需登录",
+      "outcome": "passed",
+      "duration_seconds": 0.025
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_login_missing_password",
+      "case_id": "TC-AUTH-005",
+      "title": "缺少密码字段被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.029
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_login_sql_injection_attempt",
+      "case_id": "TC-AUTH-017",
+      "title": "登录接口抗 SQL 注入",
+      "outcome": "passed",
+      "duration_seconds": 0.011
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_login_success",
+      "case_id": "TC-AUTH-002",
+      "title": "正确账号密码登录成功",
+      "outcome": "passed",
+      "duration_seconds": 0.053
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_login_unknown_phone",
+      "case_id": "TC-AUTH-004",
+      "title": "未注册手机号登录失败",
+      "outcome": "passed",
+      "duration_seconds": 0.021
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_login_wrong_password",
+      "case_id": "TC-AUTH-003",
+      "title": "密码错误登录失败",
+      "outcome": "passed",
+      "duration_seconds": 0.028
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_logout_invalidates_token",
+      "case_id": "TC-AUTH-009",
+      "title": "退出后 token 立即失效",
+      "outcome": "passed",
+      "duration_seconds": 0.053
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_me_invalid_token",
+      "case_id": "TC-AUTH-008",
+      "title": "使用伪造 token 返回 401",
+      "outcome": "passed",
+      "duration_seconds": 0.021
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_me_success",
+      "case_id": "TC-AUTH-006",
+      "title": "携带 token 获取当前用户信息",
+      "outcome": "passed",
+      "duration_seconds": 0.025
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_me_without_token",
+      "case_id": "TC-AUTH-007",
+      "title": "未登录访问个人信息返回 401",
+      "outcome": "passed",
+      "duration_seconds": 0.013
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_duplicate_phone",
+      "case_id": "TC-AUTH-011",
+      "title": "重复手机号注册失败",
+      "outcome": "passed",
+      "duration_seconds": 0.023
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_empty_name",
+      "case_id": "TC-AUTH-015",
+      "title": "姓名为空被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.014
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_invalid_phone",
+      "case_id": "TC-AUTH-012",
+      "title": "非法手机号注册失败",
+      "outcome": "passed",
+      "duration_seconds": 0.052
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_password_boundaries",
+      "case_id": "TC-AUTH-016",
+      "title": "密码 6 位与 20 位边界可以注册",
+      "outcome": "passed",
+      "duration_seconds": 0.186
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_password_too_long",
+      "case_id": "TC-AUTH-014",
+      "title": "密码超过 20 位被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.023
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_password_too_short",
+      "case_id": "TC-AUTH-013",
+      "title": "密码少于 6 位被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.017
+    },
+    {
+      "nodeid": "tests/test_auth.py::test_register_success_ignores_role_injection",
+      "case_id": "TC-AUTH-010",
+      "title": "学生注册成功且不能通过 role 字段提权",
+      "outcome": "passed",
+      "duration_seconds": 0.167
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_buildings_list",
+      "case_id": "TC-CAT-009",
+      "title": "宿舍楼列表可正常获取",
+      "outcome": "passed",
+      "duration_seconds": 0.033
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_buildings_require_auth",
+      "case_id": "TC-CAT-010",
+      "title": "宿舍楼列表未登录不可访问",
+      "outcome": "passed",
+      "duration_seconds": 0.022
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_filter_shops_by_type",
+      "case_id": "TC-CAT-003",
+      "title": "按店铺类型筛选",
+      "outcome": "passed",
+      "duration_seconds": 0.081
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_invalid_shop_type_filter",
+      "case_id": "TC-CAT-004",
+      "title": "非法店铺类型参数被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.023
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_list_shops",
+      "case_id": "TC-CAT-002",
+      "title": "店铺列表返回食堂窗口与校外商家",
+      "outcome": "passed",
+      "duration_seconds": 0.023
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_shop_detail_and_menu",
+      "case_id": "TC-CAT-006",
+      "title": "店铺详情返回店铺信息与上架菜品",
+      "outcome": "passed",
+      "duration_seconds": 0.019
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_shop_detail_requires_auth",
+      "case_id": "TC-CAT-005",
+      "title": "店铺详情未登录不可访问",
+      "outcome": "passed",
+      "duration_seconds": 0.021
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_shop_not_found",
+      "case_id": "TC-CAT-008",
+      "title": "不存在的店铺返回 404",
+      "outcome": "passed",
+      "duration_seconds": 0.028
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_shops_require_auth",
+      "case_id": "TC-CAT-001",
+      "title": "店铺列表未登录不可访问",
+      "outcome": "passed",
+      "duration_seconds": 0.007
+    },
+    {
+      "nodeid": "tests/test_catalog.py::test_student_cannot_see_off_shelf_dish",
+      "case_id": "TC-CAT-007",
+      "title": "学生看不到下架菜品，店铺账号可以看到",
+      "outcome": "passed",
+      "duration_seconds": 0.048
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_cancel_restores_stock_once",
+      "case_id": "TC-CONC-004",
+      "title": "并发取消订单只回补一次库存",
+      "outcome": "passed",
+      "duration_seconds": 0.169
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_complete_only_one_success",
+      "case_id": "TC-CONC-008",
+      "title": "并发确认送达只产生一次完成事件",
+      "outcome": "passed",
+      "duration_seconds": 0.495
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_deliver_to_building_only_one_success",
+      "case_id": "TC-CONC-007",
+      "title": "并发送达宿舍楼只生成一条楼内任务",
+      "outcome": "passed",
+      "duration_seconds": 0.38
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_dorm_claim",
+      "case_id": "TC-CONC-002",
+      "title": "并发抢楼内任务只有一人成功",
+      "outcome": "passed",
+      "duration_seconds": 0.432
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_idempotent_order_creation",
+      "case_id": "TC-CONC-005",
+      "title": "相同幂等键并发下单只生成一个订单",
+      "outcome": "passed",
+      "duration_seconds": 0.113
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_last_item_stock",
+      "case_id": "TC-CONC-003",
+      "title": "最后一件库存被并发抢购时只有一单成功",
+      "outcome": "passed",
+      "duration_seconds": 0.218
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_pay_only_one_success",
+      "case_id": "TC-CONC-006",
+      "title": "并发支付只产生一次支付事件",
+      "outcome": "passed",
+      "duration_seconds": 0.123
+    },
+    {
+      "nodeid": "tests/test_concurrency.py::test_concurrent_runner_claim",
+      "case_id": "TC-CONC-001",
+      "title": "并发抢校园配送任务只有一人成功",
+      "outcome": "passed",
+      "duration_seconds": 0.342
+    },
+    {
+      "nodeid": "tests/test_order.py::test_building_not_found",
+      "case_id": "TC-ORD-017",
+      "title": "不存在的宿舍楼被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.038
+    },
+    {
+      "nodeid": "tests/test_order.py::test_cancel_after_accepted_rejected",
+      "case_id": "TC-ORD-036",
+      "title": "商家接单后学生不能取消",
+      "outcome": "passed",
+      "duration_seconds": 0.131
+    },
+    {
+      "nodeid": "tests/test_order.py::test_cancel_by_other_student_forbidden",
+      "case_id": "TC-ORD-035",
+      "title": "非本人不能取消订单",
+      "outcome": "passed",
+      "duration_seconds": 0.062
+    },
+    {
+      "nodeid": "tests/test_order.py::test_cancel_paid_order_restores_stock_and_refund_event",
+      "case_id": "TC-ORD-034",
+      "title": "取消已支付订单回补库存并记录模拟退款",
+      "outcome": "passed",
+      "duration_seconds": 0.132
+    },
+    {
+      "nodeid": "tests/test_order.py::test_cancel_pending_order_restores_stock",
+      "case_id": "TC-ORD-033",
+      "title": "取消待支付订单回补库存",
+      "outcome": "passed",
+      "duration_seconds": 0.063
+    },
+    {
+      "nodeid": "tests/test_order.py::test_closed_shop_rejected",
+      "case_id": "TC-ORD-007",
+      "title": "休息中的店铺不能接单",
+      "outcome": "passed",
+      "duration_seconds": 0.023
+    },
+    {
+      "nodeid": "tests/test_order.py::test_create_order_success",
+      "case_id": "TC-ORD-001",
+      "title": "正常下单创建待支付订单并扣减库存",
+      "outcome": "passed",
+      "duration_seconds": 0.047
+    },
+    {
+      "nodeid": "tests/test_order.py::test_dish_not_belonging_to_shop",
+      "case_id": "TC-ORD-008",
+      "title": "菜品不属于当前店铺被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.023
+    },
+    {
+      "nodeid": "tests/test_order.py::test_double_cancel_restores_stock_once",
+      "case_id": "TC-ORD-037",
+      "title": "重复取消只回补一次库存",
+      "outcome": "passed",
+      "duration_seconds": 0.137
+    },
+    {
+      "nodeid": "tests/test_order.py::test_double_pay_rejected",
+      "case_id": "TC-ORD-039",
+      "title": "重复支付被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.105
+    },
+    {
+      "nodeid": "tests/test_order.py::test_duplicate_dish_items_are_merged",
+      "case_id": "TC-ORD-004",
+      "title": "同一菜品重复条目合并数量只扣一次库存",
+      "outcome": "passed",
+      "duration_seconds": 0.049
+    },
+    {
+      "nodeid": "tests/test_order.py::test_empty_items_rejected",
+      "case_id": "TC-ORD-005",
+      "title": "空购物车下单被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.032
+    },
+    {
+      "nodeid": "tests/test_order.py::test_idempotency_key_conflict",
+      "case_id": "TC-ORD-029",
+      "title": "幂等键相同但请求内容不同返回冲突",
+      "outcome": "passed",
+      "duration_seconds": 0.06
+    },
+    {
+      "nodeid": "tests/test_order.py::test_idempotency_key_is_scoped_by_user",
+      "case_id": "TC-ORD-030",
+      "title": "不同用户使用相同幂等键互不影响",
+      "outcome": "passed",
+      "duration_seconds": 0.081
+    },
+    {
+      "nodeid": "tests/test_order.py::test_idempotent_order_creation",
+      "case_id": "TC-ORD-028",
+      "title": "相同幂等键重复提交返回同一订单",
+      "outcome": "passed",
+      "duration_seconds": 0.074
+    },
+    {
+      "nodeid": "tests/test_order.py::test_insufficient_stock_rejected",
+      "case_id": "TC-ORD-010",
+      "title": "库存不足下单失败且库存不变",
+      "outcome": "passed",
+      "duration_seconds": 0.028
+    },
+    {
+      "nodeid": "tests/test_order.py::test_invalid_contact_phone",
+      "case_id": "TC-ORD-020",
+      "title": "联系电话格式错误被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.027
+    },
+    {
+      "nodeid": "tests/test_order.py::test_invalid_json_body_rejected",
+      "case_id": "TC-ORD-044",
+      "title": "非法 JSON 请求体返回 400",
+      "outcome": "passed",
+      "duration_seconds": 0.015
+    },
+    {
+      "nodeid": "tests/test_order.py::test_merchant_order_fee",
+      "case_id": "TC-ORD-003",
+      "title": "校外商家订单按店铺规则计算配送费",
+      "outcome": "passed",
+      "duration_seconds": 0.046
+    },
+    {
+      "nodeid": "tests/test_order.py::test_merged_quantity_over_99_rejected",
+      "case_id": "TC-ORD-016",
+      "title": "重复菜品合并后超过 99 被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.027
+    },
+    {
+      "nodeid": "tests/test_order.py::test_min_order_exact_boundary",
+      "case_id": "TC-ORD-012",
+      "title": "恰好达到起送价可以下单",
+      "outcome": "passed",
+      "duration_seconds": 0.016
+    },
+    {
+      "nodeid": "tests/test_order.py::test_min_order_not_met",
+      "case_id": "TC-ORD-011",
+      "title": "未达到起送价被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.029
+    },
+    {
+      "nodeid": "tests/test_order.py::test_non_student_cannot_create_order",
+      "case_id": "TC-ORD-022",
+      "title": "非学生账号不能下单",
+      "outcome": "passed",
+      "duration_seconds": 0.035
+    },
+    {
+      "nodeid": "tests/test_order.py::test_note_too_long",
+      "case_id": "TC-ORD-021",
+      "title": "备注超过 100 个字符被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.027
+    },
+    {
+      "nodeid": "tests/test_order.py::test_off_shelf_dish_rejected",
+      "case_id": "TC-ORD-009",
+      "title": "下架菜品不能下单",
+      "outcome": "passed",
+      "duration_seconds": 0.015
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_database_consistency",
+      "case_id": "TC-ORD-032",
+      "title": "订单金额、明细、事件与库存数据一致",
+      "outcome": "passed",
+      "duration_seconds": 0.053
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_detail_access",
+      "case_id": "TC-ORD-027",
+      "title": "订单详情只有本人可以查看",
+      "outcome": "passed",
+      "duration_seconds": 0.089
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_list_invalid_query_params",
+      "case_id": "TC-ORD-026",
+      "title": "非法状态与分页参数被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.086
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_list_is_scoped_to_student",
+      "case_id": "TC-ORD-023",
+      "title": "学生订单列表只返回自己的订单",
+      "outcome": "passed",
+      "duration_seconds": 0.121
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_list_pagination",
+      "case_id": "TC-ORD-025",
+      "title": "订单列表分页返回正确数量",
+      "outcome": "passed",
+      "duration_seconds": 0.156
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_list_status_filter",
+      "case_id": "TC-ORD-024",
+      "title": "订单列表支持按状态筛选",
+      "outcome": "passed",
+      "duration_seconds": 0.154
+    },
+    {
+      "nodeid": "tests/test_order.py::test_order_no_unique_and_pickup_code_format",
+      "case_id": "TC-ORD-031",
+      "title": "订单号唯一且取餐码为 4 位数字",
+      "outcome": "passed",
+      "duration_seconds": 0.063
+    },
+    {
+      "nodeid": "tests/test_order.py::test_pay_cancelled_order_rejected",
+      "case_id": "TC-ORD-042",
+      "title": "已取消订单不能支付",
+      "outcome": "passed",
+      "duration_seconds": 0.071
+    },
+    {
+      "nodeid": "tests/test_order.py::test_pay_idempotency",
+      "case_id": "TC-ORD-041",
+      "title": "支付幂等键重放返回首次结果",
+      "outcome": "passed",
+      "duration_seconds": 0.13
+    },
+    {
+      "nodeid": "tests/test_order.py::test_pay_order_state_and_event",
+      "case_id": "TC-ORD-038",
+      "title": "支付后状态、支付时间与事件正确",
+      "outcome": "passed",
+      "duration_seconds": 0.049
+    },
+    {
+      "nodeid": "tests/test_order.py::test_pay_other_user_order_forbidden",
+      "case_id": "TC-ORD-040",
+      "title": "非本人或非学生账号不能支付订单",
+      "outcome": "passed",
+      "duration_seconds": 0.059
+    },
+    {
+      "nodeid": "tests/test_order.py::test_quantity_over_99_rejected",
+      "case_id": "TC-ORD-014",
+      "title": "数量为 100 被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.024
+    },
+    {
+      "nodeid": "tests/test_order.py::test_quantity_upper_boundary",
+      "case_id": "TC-ORD-015",
+      "title": "数量 99 在边界内可以下单",
+      "outcome": "passed",
+      "duration_seconds": 0.033
+    },
+    {
+      "nodeid": "tests/test_order.py::test_quantity_zero_rejected",
+      "case_id": "TC-ORD-013",
+      "title": "数量为 0 被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.024
+    },
+    {
+      "nodeid": "tests/test_order.py::test_room_required",
+      "case_id": "TC-ORD-018",
+      "title": "房间号为空被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.025
+    },
+    {
+      "nodeid": "tests/test_order.py::test_room_too_long",
+      "case_id": "TC-ORD-019",
+      "title": "房间号超过 30 个字符被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.01
+    },
+    {
+      "nodeid": "tests/test_order.py::test_server_ignores_forged_money_fields",
+      "case_id": "TC-ORD-002",
+      "title": "服务端忽略客户端伪造的金额与状态字段",
+      "outcome": "passed",
+      "duration_seconds": 0.018
+    },
+    {
+      "nodeid": "tests/test_order.py::test_shop_not_found",
+      "case_id": "TC-ORD-006",
+      "title": "不存在的店铺不能下单",
+      "outcome": "passed",
+      "duration_seconds": 0.024
+    },
+    {
+      "nodeid": "tests/test_order.py::test_too_many_item_entries_rejected",
+      "case_id": "TC-ORD-043",
+      "title": "单次提交超过 30 个条目被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.026
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_accept_before_payment_rejected",
+      "case_id": "TC-FLOW-003",
+      "title": "未支付订单不能接单",
+      "outcome": "passed",
+      "duration_seconds": 0.071
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_cancel_paid_order_after_accept_flow",
+      "case_id": "TC-FLOW-023",
+      "title": "订单进入备餐后取消被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.298
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_canteen_cannot_use_merchant_arrive_gate",
+      "case_id": "TC-FLOW-006",
+      "title": "食堂订单不能调用商家到校门接口",
+      "outcome": "passed",
+      "duration_seconds": 0.138
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_dorm_claim_before_arrival_rejected",
+      "case_id": "TC-FLOW-013",
+      "title": "餐未到宿舍楼时不能接楼内任务",
+      "outcome": "passed",
+      "duration_seconds": 0.214
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_dorm_open_task_hides_room",
+      "case_id": "TC-FLOW-020",
+      "title": "楼内待接任务不泄露房间，接取后可见",
+      "outcome": "passed",
+      "duration_seconds": 0.279
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_double_complete_rejected",
+      "case_id": "TC-FLOW-018",
+      "title": "已完成订单不能重复确认送达",
+      "outcome": "passed",
+      "duration_seconds": 0.373
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_full_canteen_flow",
+      "case_id": "TC-FLOW-001",
+      "title": "食堂订单完整配送流程状态与任务闭环",
+      "outcome": "passed",
+      "duration_seconds": 0.353
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_full_merchant_flow",
+      "case_id": "TC-FLOW-002",
+      "title": "校外商家订单到校门后由校内接力配送",
+      "outcome": "passed",
+      "duration_seconds": 0.311
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_merchant_cannot_use_canteen_ready",
+      "case_id": "TC-FLOW-005",
+      "title": "商家订单不能调用食堂出餐接口",
+      "outcome": "passed",
+      "duration_seconds": 0.112
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_order_accept_by_student_forbidden",
+      "case_id": "TC-FLOW-022",
+      "title": "学生账号不能代替商家接单",
+      "outcome": "passed",
+      "duration_seconds": 0.121
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_other_building_dorm_cannot_claim",
+      "case_id": "TC-FLOW-014",
+      "title": "其他宿舍楼送餐员不能接本楼任务",
+      "outcome": "passed",
+      "duration_seconds": 0.276
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_other_dorm_cannot_complete",
+      "case_id": "TC-FLOW-017",
+      "title": "未指派的宿舍送餐员不能确认送达",
+      "outcome": "passed",
+      "duration_seconds": 0.379
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_other_shop_cannot_accept",
+      "case_id": "TC-FLOW-008",
+      "title": "其他店铺不能接本店订单",
+      "outcome": "passed",
+      "duration_seconds": 0.088
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_other_shop_cannot_ready",
+      "case_id": "TC-FLOW-009",
+      "title": "其他店铺不能操作本店出餐",
+      "outcome": "passed",
+      "duration_seconds": 0.214
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_paid_order_can_be_cancelled_via_flow",
+      "case_id": "TC-FLOW-024",
+      "title": "待接单订单取消后库存回补",
+      "outcome": "passed",
+      "duration_seconds": 0.08
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_ready_before_accept_rejected",
+      "case_id": "TC-FLOW-004",
+      "title": "未接单不能出餐",
+      "outcome": "passed",
+      "duration_seconds": 0.124
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_ready_order_reaches_runner_open_list",
+      "case_id": "TC-FLOW-025",
+      "title": "食堂与商家出餐后都会生成校园配送任务",
+      "outcome": "passed",
+      "duration_seconds": 0.379
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_runner_cannot_claim_dorm_task",
+      "case_id": "TC-FLOW-012",
+      "title": "校内配送员不能接取楼内配送任务",
+      "outcome": "passed",
+      "duration_seconds": 0.058
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_runner_cannot_claim_twice",
+      "case_id": "TC-FLOW-011",
+      "title": "已接取的校园配送任务不能被再次接取",
+      "outcome": "passed",
+      "duration_seconds": 0.283
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_runner_cannot_complete_dorm_delivery",
+      "case_id": "TC-FLOW-015",
+      "title": "校内配送员不能确认宿舍门口送达",
+      "outcome": "passed",
+      "duration_seconds": 0.357
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_runner_cannot_deliver_without_claim",
+      "case_id": "TC-FLOW-010",
+      "title": "未接取的校园配送任务不能直接送达",
+      "outcome": "passed",
+      "duration_seconds": 0.202
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_runner_claim_before_ready",
+      "case_id": "TC-FLOW-007",
+      "title": "出餐前没有可接取的校园配送任务",
+      "outcome": "passed",
+      "duration_seconds": 0.107
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_runner_open_task_hides_contact",
+      "case_id": "TC-FLOW-019",
+      "title": "校园配送待接任务不泄露房间与联系电话",
+      "outcome": "passed",
+      "duration_seconds": 0.231
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_task_scope_invalid",
+      "case_id": "TC-FLOW-021",
+      "title": "任务列表非法 scope 参数被拒绝",
+      "outcome": "passed",
+      "duration_seconds": 0.055
+    },
+    {
+      "nodeid": "tests/test_workflow.py::test_wrong_pickup_code_rejected",
+      "case_id": "TC-FLOW-016",
+      "title": "取餐码错误不能完成配送",
+      "outcome": "passed",
+      "duration_seconds": 0.352
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-14T13:58:28Z",
+  "base_url": "http://127.0.0.1:8816",
+  "browser": "Microsoft Edge (headless)",
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "aborted": false,
+  "error": null,
+  "steps": [
+    {
+      "case_id": "UI-001",
+      "title": "登录学生账号并展示店铺列表",
+      "outcome": "passed",
+      "duration_seconds": 0.999
+    },
+    {
+      "case_id": "UI-002",
+      "title": "进入店铺、加购并打开结算弹窗",
+      "outcome": "passed",
+      "duration_seconds": 1.083
+    },
+    {
+      "case_id": "UI-003",
+      "title": "提交订单并进入待支付详情",
+      "outcome": "passed",
+      "duration_seconds": 0.617
+    },
+    {
+      "case_id": "UI-004",
+      "title": "模拟支付后显示取餐码",
+      "outcome": "passed",
+      "duration_seconds": 0.651
+    },
+    {
+      "case_id": "UI-005",
+      "title": "食堂窗口接单并出餐",
+      "outcome": "passed",
+      "duration_seconds": 3.406
+    },
+    {
+      "case_id": "UI-006",
+      "title": "校内配送员接取任务并送达宿舍楼",
+      "outcome": "passed",
+      "duration_seconds": 2.537
+    },
+    {
+      "case_id": "UI-007",
+      "title": "宿舍送餐员输入取餐码完成配送",
+      "outcome": "passed",
+      "duration_seconds": 3.16
+    },
+    {
+      "case_id": "UI-008",
+      "title": "管理员统计的完成订单数增加 1",
+      "outcome": "passed",
+      "duration_seconds": 1.935
+    },
+    {
+      "case_id": "UI-009",
+      "title": "学生订单列表显示已送达",
+      "outcome": "passed",
+      "duration_seconds": 2.547
+    }
+  ],
+  "order_id": 1,
+  "order_no": "CF261214135814D706"
+}
